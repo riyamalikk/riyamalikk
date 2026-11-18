@@ -1,16 +1,31 @@
-## Hi there 👋
+Hi, I’m Riya 👋
 
-<!--
-**riyamalikk/riyamalikk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student at K.R. Mangalam University, Gurugram
 
-Here are some ideas to get you started:
+💻 I’m learning programming and exploring the world of technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently Learning
+
+* Python
+* Git & GitHub
+* Data Structures and Algorithms
+* Artificial Intelligence & Data Science
+
+🎯 My Goals
+
+* Build real-world projects
+* Improve my problem-solving skills
+* Become a skilled software developer
+
+🛠️ Tools & Technologies
+
+* Python
+* GitHub
+* Visual Studio Code
+
+📫 Connect With Me
+
+* GitHub: https://github.com/riyamalikk
+⸻
+
+⭐ Thanks for visiting my profile!
