@@ -1,6 +1,6 @@
 Hi, I’m Riya 👋
 
-🎓 B.Tech Student at K.R. Mangalam University, Gurugram
+🎓 BCA Student at K.R. Mangalam University, Gurugram
 
 💻 I’m learning programming and exploring the world of technology.
 
